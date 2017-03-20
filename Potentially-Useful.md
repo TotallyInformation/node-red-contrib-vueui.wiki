@@ -11,3 +11,7 @@ Other more complete frameworks
  
  - https://vuematerial.github.io/#/
  - https://vuetifyjs.com/
+
+A curated list of awesome things related to Vue.js
+
+ - https://github.com/vuejs/awesome-vue
