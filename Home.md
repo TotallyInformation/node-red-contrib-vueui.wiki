@@ -7,3 +7,7 @@ This is designed to be complementary to Node-RED's own Dashboard UI which uses A
 This WIKI will be used to document the design. There is also a [project for documenting requirements](https://github.com/TotallyInformation/node-red-contrib-vueui/projects/1).
 
 [[User Stories]] - These document some anticipated uses of the tool to help define the requirements.
+
+It is not intended to be a fully functional dashboard out of the box. It is intended to be a way to allow the user to create their own fully custom dashboard. At it's most simple it can be considered as a combination of several existing nodes - an http endpoint - a websocket - and a template editor. 
+
+By default the page will be just about blank. All layout, styling and widgets will be supplied by the user, via the node configuration editor panel. 
