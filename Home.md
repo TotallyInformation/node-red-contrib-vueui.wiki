@@ -13,3 +13,5 @@ It is not intended to be a fully functional dashboard out of the box. It is inte
 By default the page will be just about blank. All layout, styling and widgets will be supplied by the user, via the node configuration editor panel. 
 
 [[ Potentially Useful ]] - some libraries or other projects to consider...
+
+[[ Rendering ]] - Notes, issues and thoughts on how to get from a Vue template defined in Node-RED to a working, live, dynamically updateable page.
